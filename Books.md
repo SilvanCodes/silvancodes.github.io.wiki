@@ -15,5 +15,5 @@ Stress concentrations form when areas of the material are elastically out of ste
 
 For brittle solids like glass or concrete; stress at the tip of radius r of a crack with length L  is raised to `stress * (1 + 2 * sqrt(L/r))`.
 
-
+For materials following Hook's law the strain energy inside the material starts at zero and builds up as the expression `1/2 * stress * strain` under load.
 
