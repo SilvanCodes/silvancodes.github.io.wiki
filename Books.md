@@ -8,8 +8,9 @@ If `stress / strain` is roughly constant the material obeys Hook's law.
 
 `E = stress / strain` is called Young modulus. It states how much stress is necessary to stretch the material by 100% is indicative for the stiffness of the material. It applies when Hook's law applies.
 
-Strong means a lot of stress in necessary to break a material.
-Stiff means a material barely deforms under stress before it breaks.
+_Strong_ means a lot of stress in necessary to break a material.
+
+_Stiff_ means a material barely deforms under stress before it breaks.
 
 Stress concentrations form when areas of the material are elastically out of step with their surroundings, i.e. their stiffness varies greatly. This could be due to holes or cracks in the material (strains more than the rest) or stiffer replaced parts (strains less than the rest).
 
