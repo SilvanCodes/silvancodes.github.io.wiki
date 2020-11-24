@@ -14,7 +14,9 @@ _Stiff_ means a material barely deforms under stress before it breaks.
 
 Stress concentrations form when areas of the material are elastically out of step with their surroundings, i.e. their stiffness varies greatly. This could be due to holes or cracks in the material (strains more than the rest) or stiffer replaced parts (strains less than the rest).
 
-For brittle solids like glass or concrete; stress at the tip of radius r of a crack with length L  is raised to `stress * (1 + 2 * sqrt(L/r))`.
+For _brittle_ solids like glass or concrete; stress at the tip of radius r of a crack with length L  is raised to `stress * (1 + 2 * sqrt(L/r))`.
+
+_Tough_ solids have some sort of defense against stress concentrations.
 
 For materials following Hook's law the strain energy per unit volume inside the material starts at zero and builds up as the expression `1/2 * stress * strain` under load.
 
